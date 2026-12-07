@@ -1,0 +1,727 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <!-- Character encoding & responsive viewport settings -->
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta
+    name="description"
+    content="Personal portfolio of Lakshmipathi — Aspiring Full Stack Developer, B.Tech 3rd-year student, and 2025 Diploma graduate."
+  />
+  <title>Lakshmipathi | Aspiring Full Stack Developer</title>
+
+  <!-- Link to external CSS stylesheet (no external CSS frameworks used) -->
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <!-- =========================================================
+       HEADER & RESPONSIVE NAVIGATION BAR
+       ========================================================= -->
+  <header class="header" id="header">
+    <nav class="navbar container" aria-label="Primary Navigation">
+      <!-- Brand / Logo -->
+      <a href="#home" class="nav-logo">
+        <span class="logo-bracket">&lt;</span>Lakshmipathi<span class="logo-bracket"> /&gt;</span>
+      </a>
+
+      <!-- Mobile Hamburger Menu Button (visible on small screens) -->
+      <button
+        type="button"
+        class="nav-toggle"
+        id="nav-toggle"
+        aria-label="Toggle navigation menu"
+        aria-expanded="false"
+        aria-controls="nav-menu"
+      >
+        <span class="hamburger-line"></span>
+        <span class="hamburger-line"></span>
+        <span class="hamburger-line"></span>
+      </button>
+
+      <!-- Navigation Links -->
+      <ul class="nav-menu" id="nav-menu">
+        <li class="nav-item">
+          <a href="#home" class="nav-link active">Home</a>
+        </li>
+        <li class="nav-item">
+          <a href="#about" class="nav-link">About</a>
+        </li>
+        <li class="nav-item">
+          <a href="#skills" class="nav-link">Skills</a>
+        </li>
+        <li class="nav-item">
+          <a href="#projects" class="nav-link">Projects</a>
+        </li>
+        <li class="nav-item">
+          <a href="#education" class="nav-link">Education</a>
+        </li>
+        <li class="nav-item">
+          <a href="#contact" class="nav-link">Contact</a>
+        </li>
+      </ul>
+    </nav>
+  </header>
+
+  <main>
+    <!-- =========================================================
+         HOME / HERO SECTION
+         ========================================================= -->
+    <section class="hero section" id="home">
+      <div class="container hero-grid">
+        <!-- Left Column: Introduction, CTA Buttons & Social Links -->
+        <div class="hero-content">
+          <p class="hero-greeting">Hello, I'm</p>
+          <h1 class="hero-title">Lakshmipathi</h1>
+          <h2 class="hero-role">Aspiring Full Stack Developer</h2>
+          <p class="hero-description">
+            I am a B.Tech 3rd-year student who completed a Diploma in 2025. I enjoy turning
+            ideas into clean, responsive, and reliable web applications across both frontend
+            and backend technologies.
+          </p>
+
+          <!-- Primary Action Buttons -->
+          <div class="hero-actions">
+            <!-- Replace resume/resume.pdf with your final resume file anytime -->
+            <a
+              href="resume/resume.pdf"
+              download="Lakshmipathi_Resume.pdf"
+              class="btn btn-primary"
+            >
+              <!-- Inline SVG Download Icon -->
+              <svg
+                class="btn-icon"
+                viewBox="0 0 24 24"
+                fill="none"
+                stroke="currentColor"
+                stroke-width="2"
+                stroke-linecap="round"
+                stroke-linejoin="round"
+                aria-hidden="true"
+              >
+                <path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4" />
+                <polyline points="7 10 12 15 17 10" />
+                <line x1="12" y1="15" x2="12" y2="3" />
+              </svg>
+              Download Resume
+            </a>
+
+            <a href="#projects" class="btn btn-secondary">View Projects</a>
+          </div>
+
+          <!-- Social Media Links (Update href URLs with your actual profiles) -->
+          <div class="hero-socials" aria-label="Social Media Links">
+            <a
+              href="https://github.com/Lakshmipathi47"
+              target="_blank"
+              rel="noopener noreferrer"
+              class="social-link"
+              aria-label="Lakshmipathi on GitHub"
+            >
+              <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
+                <path
+                  d="M12 0C5.37 0 0 5.37 0 12c0 5.31 3.435 9.795 8.205 11.385.6.105.825-.255.825-.57 0-.285-.015-1.23-.015-2.235-3.015.555-3.795-.735-4.035-1.41-.135-.345-.72-1.41-1.23-1.695-.42-.225-1.02-.78-.015-.795.945-.015 1.62.87 1.845 1.23 1.08 1.815 2.805 1.305 3.495.99.105-.78.42-1.305.765-1.605-2.67-.3-5.46-1.335-5.46-5.925 0-1.305.465-2.385 1.23-3.225-.12-.3-.54-1.53.12-3.18 0 0 1.005-.315 3.3 1.23.96-.27 1.98-.405 3-.405s2.04.135 3 .405c2.295-1.56 3.3-1.23 3.3-1.23.66 1.65.24 2.88.12 3.18.765.84 1.23 1.905 1.23 3.225 0 4.605-2.805 5.625-5.475 5.925.435.375.81 1.095.81 2.22 0 1.605-.015 2.895-.015 3.3 0 .315.225.69.825.57A12.02 12.02 0 0 0 24 12c0-6.63-5.37-12-12-12z"
+                />
+              </svg>
+              <span>GitHub</span>
+            </a>
+
+            <a
+              href="https://www.linkedin.com/in/puttur-lakshmipathi-924131433/"
+              target="_blank"
+              rel="noopener noreferrer"
+              class="social-link"
+              aria-label="Lakshmipathi on LinkedIn"
+            >
+              <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
+                <path
+                  d="M20.447 20.452h-3.554v-5.569c0-1.328-.027-3.037-1.852-3.037-1.853 0-2.136 1.445-2.136 2.939v5.667H9.351V9h3.414v1.561h.046c.477-.9 1.637-1.85 3.37-1.85 3.601 0 4.267 2.37 4.267 5.455v6.286zM5.337 7.433a2.062 2.062 0 0 1-2.063-2.065 2.064 2.064 0 1 1 2.063 2.065zm1.782 13.019H3.555V9h3.564v11.452zM22.225 0H1.771C.792 0 0 .774 0 1.729v20.542C0 23.227.792 24 1.771 24h20.451C23.2 24 24 23.227 24 22.271V1.729C24 .774 23.2 0 22.222 0h.003z"
+                />
+              </svg>
+              <span>LinkedIn</span>
+            </a>
+          </div>
+        </div>
+
+        <!-- Right Column: Profile Image -->
+        <div class="hero-image-wrapper">
+          <div class="profile-frame">
+            <img
+              src="images/profile.jpeg"
+              alt="Portrait of Lakshmipathi, Aspiring Full Stack Developer"
+              class="profile-img"
+            />
+            <div class="status-badge">
+              <span class="status-dot" aria-hidden="true"></span>
+              Open to Opportunities
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- =========================================================
+         ABOUT SECTION
+         ========================================================= -->
+    <section class="about section section-alt" id="about">
+      <div class="container">
+        <div class="section-header">
+          <span class="section-tag">Get To Know Me</span>
+          <h2 class="section-title">About Me</h2>
+        </div>
+
+        <div class="about-grid">
+          <!-- Narrative Summary -->
+          <div class="about-text">
+            <p>
+              I am <strong>Lakshmipathi</strong>, an aspiring Full Stack Developer currently in my
+              <strong>3rd year of B.Tech</strong> after completing my <strong>Diploma in 2025</strong>.
+              My diploma journey gave me a strong hands-on foundation in programming logic,
+              databases, and practical software engineering.
+            </p>
+            <p>
+              Right now, I am sharpening my skills across frontend interfaces, backend APIs, and
+              database design. I love building end-to-end projects—such as my MERN Stack Inventory
+              Management System—that solve real-world workflow problems with clean, maintainable
+              code.
+            </p>
+            <p>
+              I am actively looking for internship opportunities, collaborative developer teams, and
+              challenging projects where I can contribute and continue growing as a full stack
+              engineer.
+            </p>
+          </div>
+
+          <!-- Quick Highlight Cards -->
+          <div class="about-highlights">
+            <div class="highlight-card">
+              <span class="highlight-label">Current Education</span>
+              <h3 class="highlight-value">B.Tech 3rd Year</h3>
+              <p class="highlight-note">Pursuing undergraduate degree</p>
+            </div>
+
+            <div class="highlight-card">
+              <span class="highlight-label">Previous Milestone</span>
+              <h3 class="highlight-value">Diploma (2025)</h3>
+              <p class="highlight-note">Completed engineering diploma</p>
+            </div>
+
+            <div class="highlight-card">
+              <span class="highlight-label">Career Goal</span>
+              <h3 class="highlight-value">Full Stack Dev</h3>
+              <p class="highlight-note">Frontend, Backend &amp; Databases</p>
+            </div>
+
+            <div class="highlight-card">
+              <span class="highlight-label">Featured Build</span>
+              <h3 class="highlight-value">MERN Stack</h3>
+              <p class="highlight-note">Inventory Management System</p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- =========================================================
+         SKILLS SECTION
+         ========================================================= -->
+    <section class="skills section" id="skills">
+      <div class="container">
+        <div class="section-header">
+          <span class="section-tag">Technical Toolkit</span>
+          <h2 class="section-title">Skills</h2>
+          <p class="section-subtitle">
+            Core programming languages, web technologies, and database tools I work with.
+          </p>
+        </div>
+
+        <!-- CSS Grid of 6 Requested Skills -->
+        <div class="skills-grid">
+          <!-- Skill 1: Java -->
+          <article class="skill-card">
+            <div class="skill-header">
+              <span class="skill-badge">JV</span>
+              <div>
+                <h3 class="skill-name">Java</h3>
+                <span class="skill-category">Programming &amp; OOP</span>
+              </div>
+            </div>
+            <p class="skill-desc">
+              Object-oriented programming, data structures, exception handling, and clean backend
+              problem-solving.
+            </p>
+            <div class="skill-bar" aria-label="Java proficiency">
+              <div class="skill-bar-fill" style="width: 85%;"></div>
+            </div>
+          </article>
+
+          <!-- Skill 2: Python -->
+          <article class="skill-card">
+            <div class="skill-header">
+              <span class="skill-badge">PY</span>
+              <div>
+                <h3 class="skill-name">Python</h3>
+                <span class="skill-category">Scripting &amp; Logic</span>
+              </div>
+            </div>
+            <p class="skill-desc">
+              Readable scripting, algorithmic problem solving, file handling, and foundational
+              backend development.
+            </p>
+            <div class="skill-bar" aria-label="Python proficiency">
+              <div class="skill-bar-fill" style="width: 82%;"></div>
+            </div>
+          </article>
+
+          <!-- Skill 3: HTML -->
+          <article class="skill-card">
+            <div class="skill-header">
+              <span class="skill-badge">H5</span>
+              <div>
+                <h3 class="skill-name">HTML5</h3>
+                <span class="skill-category">Semantic Structure</span>
+              </div>
+            </div>
+            <p class="skill-desc">
+              Accessible, semantic document structure, SEO-friendly tags, and well-organized form
+              markup.
+            </p>
+            <div class="skill-bar" aria-label="HTML5 proficiency">
+              <div class="skill-bar-fill" style="width: 92%;"></div>
+            </div>
+          </article>
+
+          <!-- Skill 4: CSS -->
+          <article class="skill-card">
+            <div class="skill-header">
+              <span class="skill-badge">C3</span>
+              <div>
+                <h3 class="skill-name">CSS3</h3>
+                <span class="skill-category">Styling &amp; Layout</span>
+              </div>
+            </div>
+            <p class="skill-desc">
+              Responsive web design using CSS Grid, Flexbox, custom properties, transitions, and
+              mobile-first layouts.
+            </p>
+            <div class="skill-bar" aria-label="CSS3 proficiency">
+              <div class="skill-bar-fill" style="width: 88%;"></div>
+            </div>
+          </article>
+
+          <!-- Skill 5: JavaScript -->
+          <article class="skill-card">
+            <div class="skill-header">
+              <span class="skill-badge">JS</span>
+              <div>
+                <h3 class="skill-name">JavaScript</h3>
+                <span class="skill-category">Interactivity &amp; ES6+</span>
+              </div>
+            </div>
+            <p class="skill-desc">
+              DOM manipulation, event handling, client-side form validation, and asynchronous web
+              logic.
+            </p>
+            <div class="skill-bar" aria-label="JavaScript proficiency">
+              <div class="skill-bar-fill" style="width: 84%;"></div>
+            </div>
+          </article>
+
+          <!-- Skill 6: SQL -->
+          <article class="skill-card">
+            <div class="skill-header">
+              <span class="skill-badge">DB</span>
+              <div>
+                <h3 class="skill-name">SQL</h3>
+                <span class="skill-category">Relational Databases</span>
+              </div>
+            </div>
+            <p class="skill-desc">
+              Writing structured queries, joins, aggregations, schema design, and CRUD database
+              operations.
+            </p>
+            <div class="skill-bar" aria-label="SQL proficiency">
+              <div class="skill-bar-fill" style="width: 80%;"></div>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- =========================================================
+         PROJECTS SECTION
+         ========================================================= -->
+    <section class="projects section section-alt" id="projects">
+      <div class="container">
+        <div class="section-header">
+          <span class="section-tag">Featured Work</span>
+          <h2 class="section-title">Projects</h2>
+          <p class="section-subtitle">
+            Hands-on applications built while learning full stack and core software development.
+          </p>
+        </div>
+
+        <div class="projects-grid">
+          <!-- Primary Featured Project: Inventory Management System (MERN Stack) -->
+          <article class="project-card project-featured">
+            <div class="project-top">
+              <span class="project-badge">Featured Project</span>
+              <div class="project-links">
+                <a
+                  href="https://github.com/lakshmipathi"
+                  target="_blank"
+                  rel="noopener noreferrer"
+                  class="project-link"
+                  aria-label="View Inventory Management System on GitHub"
+                >
+                  GitHub ↗
+                </a>
+              </div>
+            </div>
+
+            <h3 class="project-title">Inventory Management System</h3>
+            <p class="project-subtitle">MERN Stack Web Application</p>
+            <p class="project-desc">
+              A full-stack inventory tracking system built to manage products, monitor stock
+              quantities, organize categories, and simplify warehouse record-keeping through a
+              responsive web dashboard.
+            </p>
+
+            <ul class="project-highlights">
+              <li>RESTful API endpoints for adding, updating, and deleting inventory items</li>
+              <li>Real-time stock level tracking with category filtering and search</li>
+              <li>Clean user interface paired with structured MongoDB data models</li>
+            </ul>
+
+            <div class="project-tech">
+              <span class="tech-tag">MongoDB</span>
+              <span class="tech-tag">Express.js</span>
+              <span class="tech-tag">React</span>
+              <span class="tech-tag">Node.js</span>
+            </div>
+          </article>
+
+          <!-- Supporting Project 2: Student Record & Grade Manager -->
+          <article class="project-card">
+            <div class="project-top">
+              <span class="project-badge project-badge-secondary">Academic Project</span>
+              <div class="project-links">
+                <a
+                  href="https://github.com/lakshmipathi"
+                  target="_blank"
+                  rel="noopener noreferrer"
+                  class="project-link"
+                  aria-label="View Student Record Manager on GitHub"
+                >
+                  GitHub ↗
+                </a>
+              </div>
+            </div>
+
+            <h3 class="project-title">Student Record &amp; Grade Manager</h3>
+            <p class="project-subtitle">Java &amp; SQL Application</p>
+            <p class="project-desc">
+              A structured record-keeping application built with core Java and relational SQL
+              tables to store student details, course enrollments, and semester grade summaries.
+            </p>
+
+            <ul class="project-highlights">
+              <li>Normalized SQL schema with foreign keys and query-based reporting</li>
+              <li>Object-oriented Java classes with input validation and error handling</li>
+              <li>Fast lookup and update workflows for student academic records</li>
+            </ul>
+
+            <div class="project-tech">
+              <span class="tech-tag">Java</span>
+              <span class="tech-tag">SQL</span>
+              <span class="tech-tag">OOP</span>
+            </div>
+          </article>
+
+          <!-- Supporting Project 3: Personal Portfolio Website -->
+          <article class="project-card">
+            <div class="project-top">
+              <span class="project-badge project-badge-secondary">Frontend Build</span>
+              <div class="project-links">
+                <a href="#home" class="project-link">Live Site ↑</a>
+              </div>
+            </div>
+
+            <h3 class="project-title">Personal Developer Portfolio</h3>
+            <p class="project-subtitle">HTML5, CSS3 &amp; Vanilla JS</p>
+            <p class="project-desc">
+              This responsive personal portfolio website crafted from scratch without frameworks,
+              featuring a dark navy theme, smooth scrolling, mobile navigation, and client-side
+              form validation.
+            </p>
+
+            <ul class="project-highlights">
+              <li>Zero-dependency HTML5, CSS Grid/Flexbox, and Vanilla JavaScript</li>
+              <li>Responsive hamburger drawer and scroll-triggered back-to-top button</li>
+              <li>Accessible contact form with real-time JavaScript validation</li>
+            </ul>
+
+            <div class="project-tech">
+              <span class="tech-tag">HTML5</span>
+              <span class="tech-tag">CSS3</span>
+              <span class="tech-tag">JavaScript</span>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- =========================================================
+         EDUCATION SECTION
+         ========================================================= -->
+    <section class="education section" id="education">
+      <div class="container">
+        <div class="section-header">
+          <span class="section-tag">Academic Journey</span>
+          <h2 class="section-title">Education</h2>
+          <p class="section-subtitle">
+            My academic path building a strong foundation in engineering and software development.
+          </p>
+        </div>
+
+        <div class="timeline">
+          <!-- Education Entry 1: B.Tech (Current) -->
+          <article class="timeline-item">
+            <div class="timeline-marker" aria-hidden="true"></div>
+            <div class="timeline-card">
+              <div class="timeline-header">
+                <span class="timeline-date">2025 – Present (3rd Year)</span>
+                <span class="timeline-status">Ongoing</span>
+              </div>
+              <h3 class="timeline-title">Bachelor of Technology (B.Tech)</h3>
+              <p class="timeline-subtitle">3rd-Year Undergraduate Student</p>
+              <p class="timeline-desc">
+                Advancing my engineering studies with a focus on full stack web development,
+                databases, object-oriented programming in Java and Python, and building practical
+                software systems.
+              </p>
+            </div>
+          </article>
+
+          <!-- Education Entry 2: Diploma (Completed 2025) -->
+          <article class="timeline-item">
+            <div class="timeline-marker" aria-hidden="true"></div>
+            <div class="timeline-card">
+              <div class="timeline-header">
+                <span class="timeline-date">Completed in 2025</span>
+                <span class="timeline-status timeline-status-done">Completed</span>
+              </div>
+              <h3 class="timeline-title">Diploma in Engineering</h3>
+              <p class="timeline-subtitle">Technical &amp; Programming Foundation</p>
+              <p class="timeline-desc">
+                Completed my diploma in 2025, gaining hands-on experience in core programming
+                (Java, Python), web fundamentals (HTML, CSS, JavaScript), SQL databases, and
+                collaborative lab projects.
+              </p>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- =========================================================
+         CONTACT SECTION (Client-Side JS Validation, No Backend)
+         ========================================================= -->
+    <section class="contact section section-alt" id="contact">
+      <div class="container">
+        <div class="section-header">
+          <span class="section-tag">Let's Connect</span>
+          <h2 class="section-title">Contact Me</h2>
+          <p class="section-subtitle">
+            Have a project idea, internship opportunity, or question? Send a message below.
+          </p>
+        </div>
+
+        <div class="contact-grid">
+          <!-- Left Column: Direct Info & Social Profiles -->
+          <div class="contact-info">
+            <h3 class="contact-heading">Get in Touch</h3>
+            <p class="contact-text">
+              I'm always excited to connect with fellow developers, mentors, and recruiters. Feel
+              free to reach out using the form or connect directly via GitHub and LinkedIn.
+            </p>
+
+            <div class="contact-details">
+              <div class="contact-detail-item">
+                <span class="detail-label">Name</span>
+                <span class="detail-value">Lakshmipathi</span>
+              </div>
+
+              <div class="contact-detail-item">
+                <span class="detail-label">Role</span>
+                <span class="detail-value">Aspiring Full Stack Developer</span>
+              </div>
+
+              <div class="contact-detail-item">
+                <span class="detail-label">Email (Placeholder)</span>
+                <a href="mailto:putturlakshmipathi47@gmail.com" class="detail-link">
+                  putturlakshmipathi47@gmail.com
+                </a>
+              </div>
+            </div>
+
+            <div class="contact-socials">
+              <a
+                href="https://github.com/Lakshmipathi47"
+                target="_blank"
+                rel="noopener noreferrer"
+                class="btn btn-secondary"
+              >
+                GitHub Profile
+              </a>
+              <a
+                href="https://linkedin.com/in/puttur-lakshmipathi-924131433"
+                target="_blank"
+                rel="noopener noreferrer"
+                class="btn btn-secondary"
+              >
+                LinkedIn Profile
+              </a>
+            </div>
+          </div>
+
+          <!-- Right Column: Validated Contact Form (No Backend) -->
+          <form class="contact-form" id="contact-form" novalidate>
+            <div class="form-group">
+              <label for="name" class="form-label">Full Name</label>
+              <input
+                type="text"
+                id="name"
+                name="name"
+                class="form-input"
+                placeholder="Enter your name"
+                autocomplete="name"
+                required
+              />
+              <span class="error-message" id="name-error" aria-live="polite"></span>
+            </div>
+
+            <div class="form-group">
+              <label for="email" class="form-label">Email Address</label>
+              <input
+                type="email"
+                id="email"
+                name="email"
+                class="form-input"
+                placeholder="you@example.com"
+                autocomplete="email"
+                required
+              />
+              <span class="error-message" id="email-error" aria-live="polite"></span>
+            </div>
+
+            <div class="form-group">
+              <label for="subject" class="form-label">Subject</label>
+              <input
+                type="text"
+                id="subject"
+                name="subject"
+                class="form-input"
+                placeholder="Internship / Project Inquiry"
+                required
+              />
+              <span class="error-message" id="subject-error" aria-live="polite"></span>
+            </div>
+
+            <div class="form-group">
+              <label for="message" class="form-label">Message</label>
+              <textarea
+                id="message"
+                name="message"
+                rows="5"
+                class="form-input form-textarea"
+                placeholder="Write your message here (at least 10 characters)..."
+                required
+              ></textarea>
+              <span class="error-message" id="message-error" aria-live="polite"></span>
+            </div>
+
+            <button type="submit" class="btn btn-primary btn-full">Send Message</button>
+
+            <!-- Status Message displayed after JavaScript validation succeeds -->
+            <div class="form-status" id="form-status" role="status" aria-live="polite"></div>
+          </form>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- =========================================================
+       FOOTER SECTION
+       ========================================================= -->
+  <footer class="footer">
+    <div class="container footer-content">
+      <div class="footer-brand">
+        <a href="#home" class="nav-logo">
+          <span class="logo-bracket">&lt;</span>Lakshmipathi<span class="logo-bracket"> /&gt;</span>
+        </a>
+        <p class="footer-tagline">
+          Aspiring Full Stack Developer &bull; B.Tech 3rd-Year Student
+        </p>
+      </div>
+
+      <ul class="footer-links">
+        <li><a href="#home">Home</a></li>
+        <li><a href="#about">About</a></li>
+        <li><a href="#skills">Skills</a></li>
+        <li><a href="#projects">Projects</a></li>
+        <li><a href="#education">Education</a></li>
+        <li><a href="#contact">Contact</a></li>
+      </ul>
+
+      <div class="footer-bottom">
+        <p class="copyright">
+          &copy; <span id="current-year">2026</span> Lakshmipathi. Built with HTML5, CSS3 &amp;
+          Vanilla JavaScript.
+        </p>
+        <div class="footer-socials">
+          <a
+            href="https://github.com/lakshmipathi"
+            target="_blank"
+            rel="noopener noreferrer"
+          >
+            GitHub
+          </a>
+          <a
+            href="https://linkedin.com/in/lakshmipathi"
+            target="_blank"
+            rel="noopener noreferrer"
+          >
+            LinkedIn
+          </a>
+        </div>
+      </div>
+    </div>
+  </footer>
+
+  <!-- =========================================================
+       BACK TO TOP BUTTON
+       ========================================================= -->
+  <button
+    type="button"
+    class="back-to-top"
+    id="back-to-top"
+    aria-label="Back to top"
+    title="Back to top"
+  >
+    <svg
+      viewBox="0 0 24 24"
+      fill="none"
+      stroke="currentColor"
+      stroke-width="2.5"
+      stroke-linecap="round"
+      stroke-linejoin="round"
+      aria-hidden="true"
+    >
+      <polyline points="18 15 12 9 6 15" />
+    </svg>
+  </button>
+
+  <!-- Link to external Vanilla JavaScript file -->
+  <script src="script.js"></script>
+</body>
+</html>
